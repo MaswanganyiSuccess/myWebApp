@@ -15,6 +15,7 @@ C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\myWebApp.csp
 C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\myWebApp.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\myWebApp.RazorAssemblyInfo.cache
 C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\myWebApp.RazorAssemblyInfo.cs
+C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\myWebApp.sourcelink.json
 C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\27760\Documents\Projects\DevOps\myWebApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
